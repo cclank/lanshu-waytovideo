@@ -245,6 +245,16 @@ lanshu-waytovideo/
 - 参考视频上传可能需要 60-90 秒，平台校验较慢时更久
 - 视频生成通常需要 3-5 分钟，脚本目前最多等待约 20 分钟
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=cclank%2Flanshu-waytovideo&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-waytovideo&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=cclank/lanshu-waytovideo&amp;type=date&amp;legend=top-left" />
+    <img alt="cclank/lanshu-waytovideo 的 Star 增长曲线" src="https://api.star-history.com/chart?repos=cclank/lanshu-waytovideo&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
+
 ---
 
 <p align="center">
